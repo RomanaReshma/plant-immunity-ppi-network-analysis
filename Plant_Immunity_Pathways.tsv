@@ -1,0 +1,1086 @@
+#node	identifier	category	term ID	term description
+CBP60G	3702.F4K2R6	GO Process	GO:0001666	Response to hypoxia
+CBP60G	3702.F4K2R6	GO Process	GO:0002229	Defense response to oomycetes
+CBP60G	3702.F4K2R6	GO Process	GO:0002237	Response to molecule of bacterial origin
+CBP60G	3702.F4K2R6	GO Process	GO:0002239	Response to oomycetes
+CBP60G	3702.F4K2R6	GO Process	GO:0002376	Immune system process
+CBP60G	3702.F4K2R6	GO Process	GO:0002831	Regulation of response to biotic stimulus
+CBP60G	3702.F4K2R6	GO Process	GO:0006082	Organic acid metabolic process
+CBP60G	3702.F4K2R6	GO Process	GO:0006355	Regulation of DNA-templated transcription
+CBP60G	3702.F4K2R6	GO Process	GO:0006950	Response to stress
+CBP60G	3702.F4K2R6	GO Process	GO:0006952	Defense response
+CBP60G	3702.F4K2R6	GO Process	GO:0006955	Immune response
+CBP60G	3702.F4K2R6	GO Process	GO:0007154	Cell communication
+CBP60G	3702.F4K2R6	GO Process	GO:0007165	Signal transduction
+CBP60G	3702.F4K2R6	GO Process	GO:0008152	Metabolic process
+CBP60G	3702.F4K2R6	GO Process	GO:0008219	Cell death
+CBP60G	3702.F4K2R6	GO Process	GO:0009058	Biosynthetic process
+CBP60G	3702.F4K2R6	GO Process	GO:0009314	Response to radiation
+CBP60G	3702.F4K2R6	GO Process	GO:0009411	Response to UV
+CBP60G	3702.F4K2R6	GO Process	GO:0009416	Response to light stimulus
+CBP60G	3702.F4K2R6	GO Process	GO:0009605	Response to external stimulus
+CBP60G	3702.F4K2R6	GO Process	GO:0009607	Response to biotic stimulus
+CBP60G	3702.F4K2R6	GO Process	GO:0009617	Response to bacterium
+CBP60G	3702.F4K2R6	GO Process	GO:0009620	Response to fungus
+CBP60G	3702.F4K2R6	GO Process	GO:0009626	Plant-type hypersensitive response
+CBP60G	3702.F4K2R6	GO Process	GO:0009628	Response to abiotic stimulus
+CBP60G	3702.F4K2R6	GO Process	GO:0009696	Salicylic acid metabolic process
+CBP60G	3702.F4K2R6	GO Process	GO:0009697	Salicylic acid biosynthetic process
+CBP60G	3702.F4K2R6	GO Process	GO:0009719	Response to endogenous stimulus
+CBP60G	3702.F4K2R6	GO Process	GO:0009725	Response to hormone
+CBP60G	3702.F4K2R6	GO Process	GO:0009737	Response to abscisic acid
+CBP60G	3702.F4K2R6	GO Process	GO:0009738	Abscisic acid-activated signaling pathway
+CBP60G	3702.F4K2R6	GO Process	GO:0009755	Hormone-mediated signaling pathway
+CBP60G	3702.F4K2R6	GO Process	GO:0009787	Regulation of abscisic acid-activated signaling pathway
+CBP60G	3702.F4K2R6	GO Process	GO:0009789	Positive regulation of abscisic acid-activated signaling pathway
+CBP60G	3702.F4K2R6	GO Process	GO:0009889	Regulation of biosynthetic process
+CBP60G	3702.F4K2R6	GO Process	GO:0009966	Regulation of signal transduction
+CBP60G	3702.F4K2R6	GO Process	GO:0009967	Positive regulation of signal transduction
+CBP60G	3702.F4K2R6	GO Process	GO:0009987	Cellular process
+CBP60G	3702.F4K2R6	GO Process	GO:0010112	Regulation of systemic acquired resistance
+CBP60G	3702.F4K2R6	GO Process	GO:0010224	Response to UV-B
+CBP60G	3702.F4K2R6	GO Process	GO:0010337	Regulation of salicylic acid metabolic process
+CBP60G	3702.F4K2R6	GO Process	GO:0010468	Regulation of gene expression
+CBP60G	3702.F4K2R6	GO Process	GO:0010556	Regulation of macromolecule biosynthetic process
+CBP60G	3702.F4K2R6	GO Process	GO:0010565	Regulation of ketone metabolic process
+CBP60G	3702.F4K2R6	GO Process	GO:0010646	Regulation of cell communication
+CBP60G	3702.F4K2R6	GO Process	GO:0010647	Positive regulation of cell communication
+CBP60G	3702.F4K2R6	GO Process	GO:0012501	Programmed cell death
+CBP60G	3702.F4K2R6	GO Process	GO:0016053	Organic acid biosynthetic process
+CBP60G	3702.F4K2R6	GO Process	GO:0018958	Phenol-containing compound metabolic process
+CBP60G	3702.F4K2R6	GO Process	GO:0019219	Regulation of nucleobase-containing compound metabolic process
+CBP60G	3702.F4K2R6	GO Process	GO:0019222	Regulation of metabolic process
+CBP60G	3702.F4K2R6	GO Process	GO:0019752	Carboxylic acid metabolic process
+CBP60G	3702.F4K2R6	GO Process	GO:0023051	Regulation of signaling
+CBP60G	3702.F4K2R6	GO Process	GO:0023052	Signaling
+CBP60G	3702.F4K2R6	GO Process	GO:0023056	Positive regulation of signaling
+CBP60G	3702.F4K2R6	GO Process	GO:0031347	Regulation of defense response
+CBP60G	3702.F4K2R6	GO Process	GO:0032101	Regulation of response to external stimulus
+CBP60G	3702.F4K2R6	GO Process	GO:0032787	Monocarboxylic acid metabolic process
+CBP60G	3702.F4K2R6	GO Process	GO:0032870	Cellular response to hormone stimulus
+CBP60G	3702.F4K2R6	GO Process	GO:0033554	Cellular response to stress
+CBP60G	3702.F4K2R6	GO Process	GO:0033993	Response to lipid
+CBP60G	3702.F4K2R6	GO Process	GO:0034050	Symbiont-induced defense-related programmed cell death
+CBP60G	3702.F4K2R6	GO Process	GO:0036293	Response to decreased oxygen levels
+CBP60G	3702.F4K2R6	GO Process	GO:0036294	Cellular response to decreased oxygen levels
+CBP60G	3702.F4K2R6	GO Process	GO:0042221	Response to chemical
+CBP60G	3702.F4K2R6	GO Process	GO:0042537	Benzene-containing compound metabolic process
+CBP60G	3702.F4K2R6	GO Process	GO:0042742	Defense response to bacterium
+CBP60G	3702.F4K2R6	GO Process	GO:0043207	Response to external biotic stimulus
+CBP60G	3702.F4K2R6	GO Process	GO:0043436	Oxoacid metabolic process
+CBP60G	3702.F4K2R6	GO Process	GO:0044281	Small molecule metabolic process
+CBP60G	3702.F4K2R6	GO Process	GO:0044283	Small molecule biosynthetic process
+CBP60G	3702.F4K2R6	GO Process	GO:0044419	Biological process involved in interspecies interaction between organisms
+CBP60G	3702.F4K2R6	GO Process	GO:0045087	Innate immune response
+CBP60G	3702.F4K2R6	GO Process	GO:0046189	Phenol-containing compound biosynthetic process
+CBP60G	3702.F4K2R6	GO Process	GO:0046394	Carboxylic acid biosynthetic process
+CBP60G	3702.F4K2R6	GO Process	GO:0048518	Positive regulation of biological process
+CBP60G	3702.F4K2R6	GO Process	GO:0048522	Positive regulation of cellular process
+CBP60G	3702.F4K2R6	GO Process	GO:0048583	Regulation of response to stimulus
+CBP60G	3702.F4K2R6	GO Process	GO:0048584	Positive regulation of response to stimulus
+CBP60G	3702.F4K2R6	GO Process	GO:0050789	Regulation of biological process
+CBP60G	3702.F4K2R6	GO Process	GO:0050794	Regulation of cellular process
+CBP60G	3702.F4K2R6	GO Process	GO:0050896	Response to stimulus
+CBP60G	3702.F4K2R6	GO Process	GO:0051252	Regulation of RNA metabolic process
+CBP60G	3702.F4K2R6	GO Process	GO:0051707	Response to other organism
+CBP60G	3702.F4K2R6	GO Process	GO:0051716	Cellular response to stimulus
+CBP60G	3702.F4K2R6	GO Process	GO:0060255	Regulation of macromolecule metabolic process
+CBP60G	3702.F4K2R6	GO Process	GO:0062012	Regulation of small molecule metabolic process
+CBP60G	3702.F4K2R6	GO Process	GO:0065007	Biological regulation
+CBP60G	3702.F4K2R6	GO Process	GO:0070482	Response to oxygen levels
+CBP60G	3702.F4K2R6	GO Process	GO:0070887	Cellular response to chemical stimulus
+CBP60G	3702.F4K2R6	GO Process	GO:0071215	Cellular response to abscisic acid stimulus
+CBP60G	3702.F4K2R6	GO Process	GO:0071216	Cellular response to biotic stimulus
+CBP60G	3702.F4K2R6	GO Process	GO:0071219	Cellular response to molecule of bacterial origin
+CBP60G	3702.F4K2R6	GO Process	GO:0071396	Cellular response to lipid
+CBP60G	3702.F4K2R6	GO Process	GO:0071453	Cellular response to oxygen levels
+CBP60G	3702.F4K2R6	GO Process	GO:0071456	Cellular response to hypoxia
+CBP60G	3702.F4K2R6	GO Process	GO:0071495	Cellular response to endogenous stimulus
+CBP60G	3702.F4K2R6	GO Process	GO:0072330	Monocarboxylic acid biosynthetic process
+CBP60G	3702.F4K2R6	GO Process	GO:0080090	Regulation of primary metabolic process
+CBP60G	3702.F4K2R6	GO Process	GO:0080134	Regulation of response to stress
+CBP60G	3702.F4K2R6	GO Process	GO:0080142	Regulation of salicylic acid biosynthetic process
+CBP60G	3702.F4K2R6	GO Process	GO:0097305	Response to alcohol
+CBP60G	3702.F4K2R6	GO Process	GO:0097306	Cellular response to alcohol
+CBP60G	3702.F4K2R6	GO Process	GO:0098542	Defense response to other organism
+CBP60G	3702.F4K2R6	GO Process	GO:0140546	Defense response to symbiont
+CBP60G	3702.F4K2R6	GO Process	GO:1901419	Regulation of response to alcohol
+CBP60G	3702.F4K2R6	GO Process	GO:1901700	Response to oxygen-containing compound
+CBP60G	3702.F4K2R6	GO Process	GO:1901701	Cellular response to oxygen-containing compound
+CBP60G	3702.F4K2R6	GO Process	GO:1902584	Positive regulation of response to water deprivation
+CBP60G	3702.F4K2R6	GO Process	GO:1905957	Regulation of cellular response to alcohol
+CBP60G	3702.F4K2R6	GO Process	GO:2000070	Regulation of response to water deprivation
+CBP60G	3702.F4K2R6	GO Process	GO:2001141	Regulation of RNA biosynthetic process
+CBP60G	3702.F4K2R6	GO Function	GO:0003676	Nucleic acid binding
+CBP60G	3702.F4K2R6	GO Function	GO:0003677	DNA binding
+CBP60G	3702.F4K2R6	GO Function	GO:0003700	DNA-binding transcription factor activity
+CBP60G	3702.F4K2R6	GO Function	GO:0005488	Binding
+CBP60G	3702.F4K2R6	GO Function	GO:0005515	Protein binding
+CBP60G	3702.F4K2R6	GO Function	GO:0005516	Calmodulin binding
+CBP60G	3702.F4K2R6	GO Function	GO:0043565	Sequence-specific DNA binding
+CBP60G	3702.F4K2R6	GO Function	GO:0140110	Transcription regulator activity
+CBP60G	3702.F4K2R6	GO Component	GO:0005622	Intracellular anatomical structure
+CBP60G	3702.F4K2R6	GO Component	GO:0005634	Nucleus
+CBP60G	3702.F4K2R6	GO Component	GO:0043226	Organelle
+CBP60G	3702.F4K2R6	GO Component	GO:0043227	Membrane-bounded organelle
+CBP60G	3702.F4K2R6	GO Component	GO:0043229	Intracellular organelle
+CBP60G	3702.F4K2R6	GO Component	GO:0043231	Intracellular membrane-bounded organelle
+CBP60G	3702.F4K2R6	GO Component	GO:0110165	Cellular anatomical structure
+CBP60G	3702.F4K2R6	STRING clusters	CL:17732	Mixed, incl. EF-hand, calcium binding motif, and NAF domain
+CBP60G	3702.F4K2R6	STRING clusters	CL:18038	Mixed, incl. CG-1 DNA-binding domain, and Lipase 3 N-terminal region
+CBP60G	3702.F4K2R6	STRING clusters	CL:18040	CG-1 DNA-binding domain, and Calmodulin binding protein, central domain
+CBP60G	3702.F4K2R6	Reactome	MAP-157579	Telomere Maintenance
+CBP60G	3702.F4K2R6	Reactome	MAP-1640170	Cell Cycle
+CBP60G	3702.F4K2R6	Reactome	MAP-171319	Telomere Extension By Telomerase
+CBP60G	3702.F4K2R6	Reactome	MAP-180786	Extension of Telomeres
+CBP60G	3702.F4K2R6	Reactome	MAP-73886	Chromosome Maintenance
+CBP60G	3702.F4K2R6	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+CBP60G	3702.F4K2R6	COMPARTMENTS	GOCC:0005634	Nucleus
+CBP60G	3702.F4K2R6	COMPARTMENTS	GOCC:0043226	Organelle
+CBP60G	3702.F4K2R6	COMPARTMENTS	GOCC:0043227	Membrane-bounded organelle
+CBP60G	3702.F4K2R6	COMPARTMENTS	GOCC:0043229	Intracellular organelle
+CBP60G	3702.F4K2R6	COMPARTMENTS	GOCC:0043231	Intracellular membrane-bounded organelle
+CBP60G	3702.F4K2R6	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+CBP60G	3702.F4K2R6	UniProt Keywords	KW-0010	Activator
+CBP60G	3702.F4K2R6	UniProt Keywords	KW-0025	Alternative splicing
+CBP60G	3702.F4K2R6	UniProt Keywords	KW-0112	Calmodulin-binding
+CBP60G	3702.F4K2R6	UniProt Keywords	KW-0238	DNA-binding
+CBP60G	3702.F4K2R6	UniProt Keywords	KW-0381	Hypersensitive response
+CBP60G	3702.F4K2R6	UniProt Keywords	KW-0539	Nucleus
+CBP60G	3702.F4K2R6	UniProt Keywords	KW-0611	Plant defense
+CBP60G	3702.F4K2R6	UniProt Keywords	KW-0804	Transcription
+CBP60G	3702.F4K2R6	UniProt Keywords	KW-0805	Transcription regulation
+CBP60G	3702.F4K2R6	UniProt Keywords	KW-0938	Abscisic acid signaling pathway
+CBP60G	3702.F4K2R6	Pfam	PF07887	Calmodulin binding protein-like N-terminal domain
+CBP60G	3702.F4K2R6	InterPro	IPR012416	CALMODULIN-BINDING PROTEIN60
+CBP60G	3702.F4K2R6	InterPro	IPR046829	Calmodulin binding protein, C-terminal domain
+CBP60G	3702.F4K2R6	InterPro	IPR046830	Calmodulin binding protein, central domain
+CBP60G	3702.F4K2R6	InterPro	IPR046831	Calmodulin binding protein-like, N-terminal domain
+ICS1	3702.Q9S7H8	GO Process	GO:0006082	Organic acid metabolic process
+ICS1	3702.Q9S7H8	GO Process	GO:0006766	Vitamin metabolic process
+ICS1	3702.Q9S7H8	GO Process	GO:0006950	Response to stress
+ICS1	3702.Q9S7H8	GO Process	GO:0006952	Defense response
+ICS1	3702.Q9S7H8	GO Process	GO:0007275	Multicellular organism development
+ICS1	3702.Q9S7H8	GO Process	GO:0008152	Metabolic process
+ICS1	3702.Q9S7H8	GO Process	GO:0009058	Biosynthetic process
+ICS1	3702.Q9S7H8	GO Process	GO:0009110	Vitamin biosynthetic process
+ICS1	3702.Q9S7H8	GO Process	GO:0009266	Response to temperature stimulus
+ICS1	3702.Q9S7H8	GO Process	GO:0009409	Response to cold
+ICS1	3702.Q9S7H8	GO Process	GO:0009605	Response to external stimulus
+ICS1	3702.Q9S7H8	GO Process	GO:0009607	Response to biotic stimulus
+ICS1	3702.Q9S7H8	GO Process	GO:0009617	Response to bacterium
+ICS1	3702.Q9S7H8	GO Process	GO:0009620	Response to fungus
+ICS1	3702.Q9S7H8	GO Process	GO:0009627	Systemic acquired resistance
+ICS1	3702.Q9S7H8	GO Process	GO:0009628	Response to abiotic stimulus
+ICS1	3702.Q9S7H8	GO Process	GO:0009696	Salicylic acid metabolic process
+ICS1	3702.Q9S7H8	GO Process	GO:0009697	Salicylic acid biosynthetic process
+ICS1	3702.Q9S7H8	GO Process	GO:0009838	Abscission
+ICS1	3702.Q9S7H8	GO Process	GO:0009987	Cellular process
+ICS1	3702.Q9S7H8	GO Process	GO:0010118	Stomatal movement
+ICS1	3702.Q9S7H8	GO Process	GO:0016053	Organic acid biosynthetic process
+ICS1	3702.Q9S7H8	GO Process	GO:0018958	Phenol-containing compound metabolic process
+ICS1	3702.Q9S7H8	GO Process	GO:0019752	Carboxylic acid metabolic process
+ICS1	3702.Q9S7H8	GO Process	GO:0031347	Regulation of defense response
+ICS1	3702.Q9S7H8	GO Process	GO:0031348	Negative regulation of defense response
+ICS1	3702.Q9S7H8	GO Process	GO:0032501	Multicellular organismal process
+ICS1	3702.Q9S7H8	GO Process	GO:0032502	Developmental process
+ICS1	3702.Q9S7H8	GO Process	GO:0032787	Monocarboxylic acid metabolic process
+ICS1	3702.Q9S7H8	GO Process	GO:0042180	Ketone metabolic process
+ICS1	3702.Q9S7H8	GO Process	GO:0042181	Ketone biosynthetic process
+ICS1	3702.Q9S7H8	GO Process	GO:0042362	Fat-soluble vitamin biosynthetic process
+ICS1	3702.Q9S7H8	GO Process	GO:0042371	Vitamin K biosynthetic process
+ICS1	3702.Q9S7H8	GO Process	GO:0042372	Phylloquinone biosynthetic process
+ICS1	3702.Q9S7H8	GO Process	GO:0042373	Vitamin K metabolic process
+ICS1	3702.Q9S7H8	GO Process	GO:0042537	Benzene-containing compound metabolic process
+ICS1	3702.Q9S7H8	GO Process	GO:0042742	Defense response to bacterium
+ICS1	3702.Q9S7H8	GO Process	GO:0043207	Response to external biotic stimulus
+ICS1	3702.Q9S7H8	GO Process	GO:0043436	Oxoacid metabolic process
+ICS1	3702.Q9S7H8	GO Process	GO:0044281	Small molecule metabolic process
+ICS1	3702.Q9S7H8	GO Process	GO:0044283	Small molecule biosynthetic process
+ICS1	3702.Q9S7H8	GO Process	GO:0044419	Biological process involved in interspecies interaction between organisms
+ICS1	3702.Q9S7H8	GO Process	GO:0046189	Phenol-containing compound biosynthetic process
+ICS1	3702.Q9S7H8	GO Process	GO:0046394	Carboxylic acid biosynthetic process
+ICS1	3702.Q9S7H8	GO Process	GO:0048519	Negative regulation of biological process
+ICS1	3702.Q9S7H8	GO Process	GO:0048583	Regulation of response to stimulus
+ICS1	3702.Q9S7H8	GO Process	GO:0048585	Negative regulation of response to stimulus
+ICS1	3702.Q9S7H8	GO Process	GO:0048856	Anatomical structure development
+ICS1	3702.Q9S7H8	GO Process	GO:0050789	Regulation of biological process
+ICS1	3702.Q9S7H8	GO Process	GO:0050829	Defense response to Gram-negative bacterium
+ICS1	3702.Q9S7H8	GO Process	GO:0050832	Defense response to fungus
+ICS1	3702.Q9S7H8	GO Process	GO:0050896	Response to stimulus
+ICS1	3702.Q9S7H8	GO Process	GO:0051707	Response to other organism
+ICS1	3702.Q9S7H8	GO Process	GO:0060866	Leaf abscission
+ICS1	3702.Q9S7H8	GO Process	GO:0065007	Biological regulation
+ICS1	3702.Q9S7H8	GO Process	GO:0072330	Monocarboxylic acid biosynthetic process
+ICS1	3702.Q9S7H8	GO Process	GO:0080134	Regulation of response to stress
+ICS1	3702.Q9S7H8	GO Process	GO:0098542	Defense response to other organism
+ICS1	3702.Q9S7H8	GO Process	GO:0140546	Defense response to symbiont
+ICS1	3702.Q9S7H8	GO Function	GO:0003824	Catalytic activity
+ICS1	3702.Q9S7H8	GO Function	GO:0008909	Isochorismate synthase activity
+ICS1	3702.Q9S7H8	GO Function	GO:0016853	Isomerase activity
+ICS1	3702.Q9S7H8	GO Function	GO:0016866	Intramolecular transferase activity
+ICS1	3702.Q9S7H8	GO Function	GO:0050486	Intramolecular hydroxytransferase activity
+ICS1	3702.Q9S7H8	GO Component	GO:0005622	Intracellular anatomical structure
+ICS1	3702.Q9S7H8	GO Component	GO:0005737	Cytoplasm
+ICS1	3702.Q9S7H8	GO Component	GO:0009507	Chloroplast
+ICS1	3702.Q9S7H8	GO Component	GO:0009536	Plastid
+ICS1	3702.Q9S7H8	GO Component	GO:0043226	Organelle
+ICS1	3702.Q9S7H8	GO Component	GO:0043227	Membrane-bounded organelle
+ICS1	3702.Q9S7H8	GO Component	GO:0043229	Intracellular organelle
+ICS1	3702.Q9S7H8	GO Component	GO:0043231	Intracellular membrane-bounded organelle
+ICS1	3702.Q9S7H8	GO Component	GO:0110165	Cellular anatomical structure
+ICS1	3702.Q9S7H8	STRING clusters	CL:12454	Amino-acid biosynthesis, and Folic acid-containing compound metabolic process
+ICS1	3702.Q9S7H8	STRING clusters	CL:12455	Amino-acid biosynthesis, and S-adenosylmethionine metabolic process
+ICS1	3702.Q9S7H8	STRING clusters	CL:12593	Aromatic amino acid family biosynthetic process
+ICS1	3702.Q9S7H8	STRING clusters	CL:12594	Phenylalanine, tyrosine and tryptophan biosynthesis
+ICS1	3702.Q9S7H8	KEGG	ath00130	Ubiquinone and other terpenoid-quinone biosynthesis
+ICS1	3702.Q9S7H8	KEGG	ath01100	Metabolic pathways
+ICS1	3702.Q9S7H8	KEGG	ath01110	Biosynthesis of secondary metabolites
+ICS1	3702.Q9S7H8	KEGG	ath01240	Biosynthesis of cofactors
+ICS1	3702.Q9S7H8	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+ICS1	3702.Q9S7H8	COMPARTMENTS	GOCC:0005737	Cytoplasm
+ICS1	3702.Q9S7H8	COMPARTMENTS	GOCC:0009536	Plastid
+ICS1	3702.Q9S7H8	COMPARTMENTS	GOCC:0043226	Organelle
+ICS1	3702.Q9S7H8	COMPARTMENTS	GOCC:0043227	Membrane-bounded organelle
+ICS1	3702.Q9S7H8	COMPARTMENTS	GOCC:0043229	Intracellular organelle
+ICS1	3702.Q9S7H8	COMPARTMENTS	GOCC:0043231	Intracellular membrane-bounded organelle
+ICS1	3702.Q9S7H8	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+ICS1	3702.Q9S7H8	UniProt Keywords	KW-0025	Alternative splicing
+ICS1	3702.Q9S7H8	UniProt Keywords	KW-0150	Chloroplast
+ICS1	3702.Q9S7H8	UniProt Keywords	KW-0413	Isomerase
+ICS1	3702.Q9S7H8	UniProt Keywords	KW-0460	Magnesium
+ICS1	3702.Q9S7H8	UniProt Keywords	KW-0611	Plant defense
+ICS1	3702.Q9S7H8	UniProt Keywords	KW-0809	Transit peptide
+ICS1	3702.Q9S7H8	UniProt Keywords	KW-0934	Plastid
+ICS1	3702.Q9S7H8	Pfam	PF00425	Chorismate binding enzyme
+ICS1	3702.Q9S7H8	InterPro	IPR004561	Isochorismate synthase
+ICS1	3702.Q9S7H8	InterPro	IPR005801	ADC synthase
+ICS1	3702.Q9S7H8	InterPro	IPR015890	Chorismate-utilising enzyme, C-terminal
+ICS1	3702.Q9S7H8	InterPro	IPR044250	Isochorismate synthase MenF-like
+NPR1	3702.P93002	GO Process	GO:0001666	Response to hypoxia
+NPR1	3702.P93002	GO Process	GO:0002376	Immune system process
+NPR1	3702.P93002	GO Process	GO:0002831	Regulation of response to biotic stimulus
+NPR1	3702.P93002	GO Process	GO:0006355	Regulation of DNA-templated transcription
+NPR1	3702.P93002	GO Process	GO:0006950	Response to stress
+NPR1	3702.P93002	GO Process	GO:0006952	Defense response
+NPR1	3702.P93002	GO Process	GO:0006955	Immune response
+NPR1	3702.P93002	GO Process	GO:0007154	Cell communication
+NPR1	3702.P93002	GO Process	GO:0007165	Signal transduction
+NPR1	3702.P93002	GO Process	GO:0008152	Metabolic process
+NPR1	3702.P93002	GO Process	GO:0008219	Cell death
+NPR1	3702.P93002	GO Process	GO:0009266	Response to temperature stimulus
+NPR1	3702.P93002	GO Process	GO:0009408	Response to heat
+NPR1	3702.P93002	GO Process	GO:0009605	Response to external stimulus
+NPR1	3702.P93002	GO Process	GO:0009607	Response to biotic stimulus
+NPR1	3702.P93002	GO Process	GO:0009611	Response to wounding
+NPR1	3702.P93002	GO Process	GO:0009617	Response to bacterium
+NPR1	3702.P93002	GO Process	GO:0009620	Response to fungus
+NPR1	3702.P93002	GO Process	GO:0009625	Response to insect
+NPR1	3702.P93002	GO Process	GO:0009626	Plant-type hypersensitive response
+NPR1	3702.P93002	GO Process	GO:0009627	Systemic acquired resistance
+NPR1	3702.P93002	GO Process	GO:0009628	Response to abiotic stimulus
+NPR1	3702.P93002	GO Process	GO:0009682	Induced systemic resistance
+NPR1	3702.P93002	GO Process	GO:0009751	Response to salicylic acid
+NPR1	3702.P93002	GO Process	GO:0009862	Systemic acquired resistance, salicylic acid mediated signaling pathway
+NPR1	3702.P93002	GO Process	GO:0009863	Salicylic acid mediated signaling pathway
+NPR1	3702.P93002	GO Process	GO:0009889	Regulation of biosynthetic process
+NPR1	3702.P93002	GO Process	GO:0009891	Positive regulation of biosynthetic process
+NPR1	3702.P93002	GO Process	GO:0009893	Positive regulation of metabolic process
+NPR1	3702.P93002	GO Process	GO:0009966	Regulation of signal transduction
+NPR1	3702.P93002	GO Process	GO:0009987	Cellular process
+NPR1	3702.P93002	GO Process	GO:0010112	Regulation of systemic acquired resistance
+NPR1	3702.P93002	GO Process	GO:0010468	Regulation of gene expression
+NPR1	3702.P93002	GO Process	GO:0010556	Regulation of macromolecule biosynthetic process
+NPR1	3702.P93002	GO Process	GO:0010557	Positive regulation of macromolecule biosynthetic process
+NPR1	3702.P93002	GO Process	GO:0010604	Positive regulation of macromolecule metabolic process
+NPR1	3702.P93002	GO Process	GO:0010646	Regulation of cell communication
+NPR1	3702.P93002	GO Process	GO:0012501	Programmed cell death
+NPR1	3702.P93002	GO Process	GO:0014074	Response to purine-containing compound
+NPR1	3702.P93002	GO Process	GO:0016567	Protein ubiquitination
+NPR1	3702.P93002	GO Process	GO:0019219	Regulation of nucleobase-containing compound metabolic process
+NPR1	3702.P93002	GO Process	GO:0019222	Regulation of metabolic process
+NPR1	3702.P93002	GO Process	GO:0019538	Protein metabolic process
+NPR1	3702.P93002	GO Process	GO:0023051	Regulation of signaling
+NPR1	3702.P93002	GO Process	GO:0023052	Signaling
+NPR1	3702.P93002	GO Process	GO:0031347	Regulation of defense response
+NPR1	3702.P93002	GO Process	GO:0031348	Negative regulation of defense response
+NPR1	3702.P93002	GO Process	GO:0032101	Regulation of response to external stimulus
+NPR1	3702.P93002	GO Process	GO:0032446	Protein modification by small protein conjugation
+NPR1	3702.P93002	GO Process	GO:0033198	Response to ATP
+NPR1	3702.P93002	GO Process	GO:0033554	Cellular response to stress
+NPR1	3702.P93002	GO Process	GO:0034050	Symbiont-induced defense-related programmed cell death
+NPR1	3702.P93002	GO Process	GO:0036211	Protein modification process
+NPR1	3702.P93002	GO Process	GO:0036293	Response to decreased oxygen levels
+NPR1	3702.P93002	GO Process	GO:0042221	Response to chemical
+NPR1	3702.P93002	GO Process	GO:0042742	Defense response to bacterium
+NPR1	3702.P93002	GO Process	GO:0043170	Macromolecule metabolic process
+NPR1	3702.P93002	GO Process	GO:0043207	Response to external biotic stimulus
+NPR1	3702.P93002	GO Process	GO:0043412	Macromolecule modification
+NPR1	3702.P93002	GO Process	GO:0043687	Post-translational protein modification
+NPR1	3702.P93002	GO Process	GO:0044238	Primary metabolic process
+NPR1	3702.P93002	GO Process	GO:0044419	Biological process involved in interspecies interaction between organisms
+NPR1	3702.P93002	GO Process	GO:0045087	Innate immune response
+NPR1	3702.P93002	GO Process	GO:0045893	Positive regulation of DNA-templated transcription
+NPR1	3702.P93002	GO Process	GO:0045935	Positive regulation of nucleobase-containing compound metabolic process
+NPR1	3702.P93002	GO Process	GO:0046683	Response to organophosphorus
+NPR1	3702.P93002	GO Process	GO:0048518	Positive regulation of biological process
+NPR1	3702.P93002	GO Process	GO:0048519	Negative regulation of biological process
+NPR1	3702.P93002	GO Process	GO:0048522	Positive regulation of cellular process
+NPR1	3702.P93002	GO Process	GO:0048583	Regulation of response to stimulus
+NPR1	3702.P93002	GO Process	GO:0048585	Negative regulation of response to stimulus
+NPR1	3702.P93002	GO Process	GO:0050789	Regulation of biological process
+NPR1	3702.P93002	GO Process	GO:0050794	Regulation of cellular process
+NPR1	3702.P93002	GO Process	GO:0050832	Defense response to fungus
+NPR1	3702.P93002	GO Process	GO:0050896	Response to stimulus
+NPR1	3702.P93002	GO Process	GO:0051252	Regulation of RNA metabolic process
+NPR1	3702.P93002	GO Process	GO:0051254	Positive regulation of RNA metabolic process
+NPR1	3702.P93002	GO Process	GO:0051707	Response to other organism
+NPR1	3702.P93002	GO Process	GO:0051716	Cellular response to stimulus
+NPR1	3702.P93002	GO Process	GO:0060255	Regulation of macromolecule metabolic process
+NPR1	3702.P93002	GO Process	GO:0065007	Biological regulation
+NPR1	3702.P93002	GO Process	GO:0070482	Response to oxygen levels
+NPR1	3702.P93002	GO Process	GO:0070647	Protein modification by small protein conjugation or removal
+NPR1	3702.P93002	GO Process	GO:0070887	Cellular response to chemical stimulus
+NPR1	3702.P93002	GO Process	GO:0071318	Cellular response to ATP
+NPR1	3702.P93002	GO Process	GO:0071446	Cellular response to salicylic acid stimulus
+NPR1	3702.P93002	GO Process	GO:0080090	Regulation of primary metabolic process
+NPR1	3702.P93002	GO Process	GO:0080134	Regulation of response to stress
+NPR1	3702.P93002	GO Process	GO:0098542	Defense response to other organism
+NPR1	3702.P93002	GO Process	GO:0106167	Extracellular ATP signaling
+NPR1	3702.P93002	GO Process	GO:0140546	Defense response to symbiont
+NPR1	3702.P93002	GO Process	GO:1900424	Regulation of defense response to bacterium
+NPR1	3702.P93002	GO Process	GO:1901698	Response to nitrogen compound
+NPR1	3702.P93002	GO Process	GO:1901699	Cellular response to nitrogen compound
+NPR1	3702.P93002	GO Process	GO:1901700	Response to oxygen-containing compound
+NPR1	3702.P93002	GO Process	GO:1901701	Cellular response to oxygen-containing compound
+NPR1	3702.P93002	GO Process	GO:1902680	Positive regulation of RNA biosynthetic process
+NPR1	3702.P93002	GO Process	GO:2000022	Regulation of jasmonic acid mediated signaling pathway
+NPR1	3702.P93002	GO Process	GO:2000031	Regulation of salicylic acid mediated signaling pathway
+NPR1	3702.P93002	GO Process	GO:2001141	Regulation of RNA biosynthetic process
+NPR1	3702.P93002	GO Function	GO:0003712	Transcription coregulator activity
+NPR1	3702.P93002	GO Function	GO:0005488	Binding
+NPR1	3702.P93002	GO Function	GO:0005515	Protein binding
+NPR1	3702.P93002	GO Function	GO:0008270	Zinc ion binding
+NPR1	3702.P93002	GO Function	GO:0030674	Protein-macromolecule adaptor activity
+NPR1	3702.P93002	GO Function	GO:0031406	Carboxylic acid binding
+NPR1	3702.P93002	GO Function	GO:0033293	Monocarboxylic acid binding
+NPR1	3702.P93002	GO Function	GO:0036094	Small molecule binding
+NPR1	3702.P93002	GO Function	GO:0043167	Ion binding
+NPR1	3702.P93002	GO Function	GO:0043168	Anion binding
+NPR1	3702.P93002	GO Function	GO:0043169	Cation binding
+NPR1	3702.P93002	GO Function	GO:0043177	Organic acid binding
+NPR1	3702.P93002	GO Function	GO:0046872	Metal ion binding
+NPR1	3702.P93002	GO Function	GO:0046914	Transition metal ion binding
+NPR1	3702.P93002	GO Function	GO:0060090	Molecular adaptor activity
+NPR1	3702.P93002	GO Function	GO:0140110	Transcription regulator activity
+NPR1	3702.P93002	GO Function	GO:1901149	Salicylic acid binding
+NPR1	3702.P93002	GO Component	GO:0005622	Intracellular anatomical structure
+NPR1	3702.P93002	GO Component	GO:0005634	Nucleus
+NPR1	3702.P93002	GO Component	GO:0005654	Nucleoplasm
+NPR1	3702.P93002	GO Component	GO:0005667	Transcription regulator complex
+NPR1	3702.P93002	GO Component	GO:0005737	Cytoplasm
+NPR1	3702.P93002	GO Component	GO:0016604	Nuclear body
+NPR1	3702.P93002	GO Component	GO:0031974	Membrane-enclosed lumen
+NPR1	3702.P93002	GO Component	GO:0031981	Nuclear lumen
+NPR1	3702.P93002	GO Component	GO:0032991	Protein-containing complex
+NPR1	3702.P93002	GO Component	GO:0043226	Organelle
+NPR1	3702.P93002	GO Component	GO:0043227	Membrane-bounded organelle
+NPR1	3702.P93002	GO Component	GO:0043228	Membraneless organelle
+NPR1	3702.P93002	GO Component	GO:0043229	Intracellular organelle
+NPR1	3702.P93002	GO Component	GO:0043231	Intracellular membrane-bounded organelle
+NPR1	3702.P93002	GO Component	GO:0043232	Intracellular membraneless organelle
+NPR1	3702.P93002	GO Component	GO:0043233	Organelle lumen
+NPR1	3702.P93002	GO Component	GO:0070013	Intracellular organelle lumen
+NPR1	3702.P93002	GO Component	GO:0090575	RNA polymerase II transcription regulator complex
+NPR1	3702.P93002	GO Component	GO:0110165	Cellular anatomical structure
+NPR1	3702.P93002	GO Component	GO:0140513	Nuclear protein-containing complex
+NPR1	3702.P93002	STRING clusters	CL:26618	Mixed, incl. Response to fatty acid, and alpha-Linolenic acid metabolism
+NPR1	3702.P93002	STRING clusters	CL:26619	Mixed, incl. alpha-Linolenic acid metabolism, and Jasmonic acid signaling pathway
+NPR1	3702.P93002	STRING clusters	CL:26733	Mixed, incl. Regulation of systemic acquired resistance, and Allergen V5/Tpx-1-related, conserved site
+NPR1	3702.P93002	STRING clusters	CL:26734	Mixed, incl. Zinc finger C2HC, NPR-type, and Allergen V5/Tpx-1-related, conserved site
+NPR1	3702.P93002	STRING clusters	CL:26735	Zinc finger C2HC, NPR-type, and Seed dormancy control
+NPR1	3702.P93002	STRING clusters	CL:26737	Mixed, incl. Regulatory protein NPR, and NPR1 interacting
+NPR1	3702.P93002	STRING clusters	CL:26740	Regulatory protein NPR, and Response to xenobiotic stimulus
+NPR1	3702.P93002	KEGG	ath04075	Plant hormone signal transduction
+NPR1	3702.P93002	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+NPR1	3702.P93002	COMPARTMENTS	GOCC:0005634	Nucleus
+NPR1	3702.P93002	COMPARTMENTS	GOCC:0005654	Nucleoplasm
+NPR1	3702.P93002	COMPARTMENTS	GOCC:0005737	Cytoplasm
+NPR1	3702.P93002	COMPARTMENTS	GOCC:0016604	Nuclear body
+NPR1	3702.P93002	COMPARTMENTS	GOCC:0031974	Membrane-enclosed lumen
+NPR1	3702.P93002	COMPARTMENTS	GOCC:0031981	Nuclear lumen
+NPR1	3702.P93002	COMPARTMENTS	GOCC:0043226	Organelle
+NPR1	3702.P93002	COMPARTMENTS	GOCC:0043227	Membrane-bounded organelle
+NPR1	3702.P93002	COMPARTMENTS	GOCC:0043229	Intracellular organelle
+NPR1	3702.P93002	COMPARTMENTS	GOCC:0043231	Intracellular membrane-bounded organelle
+NPR1	3702.P93002	COMPARTMENTS	GOCC:0043233	Organelle lumen
+NPR1	3702.P93002	COMPARTMENTS	GOCC:0070013	Intracellular organelle lumen
+NPR1	3702.P93002	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+NPR1	3702.P93002	UniProt Keywords	KW-0010	Activator
+NPR1	3702.P93002	UniProt Keywords	KW-0040	ANK repeat
+NPR1	3702.P93002	UniProt Keywords	KW-0381	Hypersensitive response
+NPR1	3702.P93002	UniProt Keywords	KW-0479	Metal-binding
+NPR1	3702.P93002	UniProt Keywords	KW-0539	Nucleus
+NPR1	3702.P93002	UniProt Keywords	KW-0597	Phosphoprotein
+NPR1	3702.P93002	UniProt Keywords	KW-0611	Plant defense
+NPR1	3702.P93002	UniProt Keywords	KW-0677	Repeat
+NPR1	3702.P93002	UniProt Keywords	KW-0678	Repressor
+NPR1	3702.P93002	UniProt Keywords	KW-0702	S-nitrosylation
+NPR1	3702.P93002	UniProt Keywords	KW-0804	Transcription
+NPR1	3702.P93002	UniProt Keywords	KW-0805	Transcription regulation
+NPR1	3702.P93002	UniProt Keywords	KW-0832	Ubl conjugation
+NPR1	3702.P93002	UniProt Keywords	KW-0833	Ubl conjugation pathway
+NPR1	3702.P93002	UniProt Keywords	KW-0862	Zinc
+NPR1	3702.P93002	UniProt Keywords	KW-0863	Zinc-finger
+NPR1	3702.P93002	UniProt Keywords	KW-0963	Cytoplasm
+NPR1	3702.P93002	UniProt Keywords	KW-1015	Disulfide bond
+NPR1	3702.P93002	Pfam	PF12313	NPR1/NIM1 like defence protein C terminal
+NPR1	3702.P93002	InterPro	IPR000210	BTB/POZ domain
+NPR1	3702.P93002	InterPro	IPR002110	Ankyrin repeat
+NPR1	3702.P93002	InterPro	IPR011333	SKP1/BTB/POZ domain superfamily
+NPR1	3702.P93002	InterPro	IPR021094	NPR1/NIM1-like, C-terminal
+NPR1	3702.P93002	InterPro	IPR024228	Regulatory protein NPR, central domain
+NPR1	3702.P93002	InterPro	IPR036770	Ankyrin repeat-containing domain superfamily
+NPR1	3702.P93002	InterPro	IPR044292	Regulatory protein NPR
+NPR1	3702.P93002	InterPro	IPR057250	Zinc finger C2HC, NPR-type
+NPR1	3702.P93002	SMART	SM00225	Broad-Complex, Tramtrack and Bric a brac
+NPR1	3702.P93002	SMART	SM00248	Ankyrin repeats
+PAD4	3702.Q9S745	GO Process	GO:0000160	Phosphorelay signal transduction system
+PAD4	3702.Q9S745	GO Process	GO:0001666	Response to hypoxia
+PAD4	3702.Q9S745	GO Process	GO:0002213	Defense response to insect
+PAD4	3702.Q9S745	GO Process	GO:0002376	Immune system process
+PAD4	3702.Q9S745	GO Process	GO:0002831	Regulation of response to biotic stimulus
+PAD4	3702.Q9S745	GO Process	GO:0002833	Positive regulation of response to biotic stimulus
+PAD4	3702.Q9S745	GO Process	GO:0006629	Lipid metabolic process
+PAD4	3702.Q9S745	GO Process	GO:0006950	Response to stress
+PAD4	3702.Q9S745	GO Process	GO:0006952	Defense response
+PAD4	3702.Q9S745	GO Process	GO:0006955	Immune response
+PAD4	3702.Q9S745	GO Process	GO:0007154	Cell communication
+PAD4	3702.Q9S745	GO Process	GO:0007165	Signal transduction
+PAD4	3702.Q9S745	GO Process	GO:0007275	Multicellular organism development
+PAD4	3702.Q9S745	GO Process	GO:0008152	Metabolic process
+PAD4	3702.Q9S745	GO Process	GO:0008219	Cell death
+PAD4	3702.Q9S745	GO Process	GO:0009056	Catabolic process
+PAD4	3702.Q9S745	GO Process	GO:0009314	Response to radiation
+PAD4	3702.Q9S745	GO Process	GO:0009411	Response to UV
+PAD4	3702.Q9S745	GO Process	GO:0009416	Response to light stimulus
+PAD4	3702.Q9S745	GO Process	GO:0009605	Response to external stimulus
+PAD4	3702.Q9S745	GO Process	GO:0009607	Response to biotic stimulus
+PAD4	3702.Q9S745	GO Process	GO:0009617	Response to bacterium
+PAD4	3702.Q9S745	GO Process	GO:0009625	Response to insect
+PAD4	3702.Q9S745	GO Process	GO:0009626	Plant-type hypersensitive response
+PAD4	3702.Q9S745	GO Process	GO:0009627	Systemic acquired resistance
+PAD4	3702.Q9S745	GO Process	GO:0009628	Response to abiotic stimulus
+PAD4	3702.Q9S745	GO Process	GO:0009653	Anatomical structure morphogenesis
+PAD4	3702.Q9S745	GO Process	GO:0009719	Response to endogenous stimulus
+PAD4	3702.Q9S745	GO Process	GO:0009723	Response to ethylene
+PAD4	3702.Q9S745	GO Process	GO:0009725	Response to hormone
+PAD4	3702.Q9S745	GO Process	GO:0009743	Response to carbohydrate
+PAD4	3702.Q9S745	GO Process	GO:0009751	Response to salicylic acid
+PAD4	3702.Q9S745	GO Process	GO:0009755	Hormone-mediated signaling pathway
+PAD4	3702.Q9S745	GO Process	GO:0009838	Abscission
+PAD4	3702.Q9S745	GO Process	GO:0009862	Systemic acquired resistance, salicylic acid mediated signaling pathway
+PAD4	3702.Q9S745	GO Process	GO:0009863	Salicylic acid mediated signaling pathway
+PAD4	3702.Q9S745	GO Process	GO:0009873	Ethylene-activated signaling pathway
+PAD4	3702.Q9S745	GO Process	GO:0009889	Regulation of biosynthetic process
+PAD4	3702.Q9S745	GO Process	GO:0009891	Positive regulation of biosynthetic process
+PAD4	3702.Q9S745	GO Process	GO:0009893	Positive regulation of metabolic process
+PAD4	3702.Q9S745	GO Process	GO:0009966	Regulation of signal transduction
+PAD4	3702.Q9S745	GO Process	GO:0009967	Positive regulation of signal transduction
+PAD4	3702.Q9S745	GO Process	GO:0009968	Negative regulation of signal transduction
+PAD4	3702.Q9S745	GO Process	GO:0009987	Cellular process
+PAD4	3702.Q9S745	GO Process	GO:0010104	Regulation of ethylene-activated signaling pathway
+PAD4	3702.Q9S745	GO Process	GO:0010105	Negative regulation of ethylene-activated signaling pathway
+PAD4	3702.Q9S745	GO Process	GO:0010150	Leaf senescence
+PAD4	3702.Q9S745	GO Process	GO:0010225	Response to UV-C
+PAD4	3702.Q9S745	GO Process	GO:0010310	Regulation of hydrogen peroxide metabolic process
+PAD4	3702.Q9S745	GO Process	GO:0010337	Regulation of salicylic acid metabolic process
+PAD4	3702.Q9S745	GO Process	GO:0010353	Response to trehalose
+PAD4	3702.Q9S745	GO Process	GO:0010565	Regulation of ketone metabolic process
+PAD4	3702.Q9S745	GO Process	GO:0010618	Aerenchyma formation
+PAD4	3702.Q9S745	GO Process	GO:0010646	Regulation of cell communication
+PAD4	3702.Q9S745	GO Process	GO:0010647	Positive regulation of cell communication
+PAD4	3702.Q9S745	GO Process	GO:0010648	Negative regulation of cell communication
+PAD4	3702.Q9S745	GO Process	GO:0012501	Programmed cell death
+PAD4	3702.Q9S745	GO Process	GO:0016042	Lipid catabolic process
+PAD4	3702.Q9S745	GO Process	GO:0019222	Regulation of metabolic process
+PAD4	3702.Q9S745	GO Process	GO:0023051	Regulation of signaling
+PAD4	3702.Q9S745	GO Process	GO:0023052	Signaling
+PAD4	3702.Q9S745	GO Process	GO:0023056	Positive regulation of signaling
+PAD4	3702.Q9S745	GO Process	GO:0023057	Negative regulation of signaling
+PAD4	3702.Q9S745	GO Process	GO:0031347	Regulation of defense response
+PAD4	3702.Q9S745	GO Process	GO:0031348	Negative regulation of defense response
+PAD4	3702.Q9S745	GO Process	GO:0031349	Positive regulation of defense response
+PAD4	3702.Q9S745	GO Process	GO:0032101	Regulation of response to external stimulus
+PAD4	3702.Q9S745	GO Process	GO:0032103	Positive regulation of response to external stimulus
+PAD4	3702.Q9S745	GO Process	GO:0032501	Multicellular organismal process
+PAD4	3702.Q9S745	GO Process	GO:0032502	Developmental process
+PAD4	3702.Q9S745	GO Process	GO:0032870	Cellular response to hormone stimulus
+PAD4	3702.Q9S745	GO Process	GO:0033554	Cellular response to stress
+PAD4	3702.Q9S745	GO Process	GO:0034050	Symbiont-induced defense-related programmed cell death
+PAD4	3702.Q9S745	GO Process	GO:0034285	Response to disaccharide
+PAD4	3702.Q9S745	GO Process	GO:0035556	Intracellular signal transduction
+PAD4	3702.Q9S745	GO Process	GO:0036293	Response to decreased oxygen levels
+PAD4	3702.Q9S745	GO Process	GO:0042221	Response to chemical
+PAD4	3702.Q9S745	GO Process	GO:0042742	Defense response to bacterium
+PAD4	3702.Q9S745	GO Process	GO:0042762	Regulation of sulfur metabolic process
+PAD4	3702.Q9S745	GO Process	GO:0043207	Response to external biotic stimulus
+PAD4	3702.Q9S745	GO Process	GO:0043455	Regulation of secondary metabolic process
+PAD4	3702.Q9S745	GO Process	GO:0044238	Primary metabolic process
+PAD4	3702.Q9S745	GO Process	GO:0044419	Biological process involved in interspecies interaction between organisms
+PAD4	3702.Q9S745	GO Process	GO:0045087	Innate immune response
+PAD4	3702.Q9S745	GO Process	GO:0048366	Leaf development
+PAD4	3702.Q9S745	GO Process	GO:0048367	Shoot system development
+PAD4	3702.Q9S745	GO Process	GO:0048518	Positive regulation of biological process
+PAD4	3702.Q9S745	GO Process	GO:0048519	Negative regulation of biological process
+PAD4	3702.Q9S745	GO Process	GO:0048522	Positive regulation of cellular process
+PAD4	3702.Q9S745	GO Process	GO:0048523	Negative regulation of cellular process
+PAD4	3702.Q9S745	GO Process	GO:0048583	Regulation of response to stimulus
+PAD4	3702.Q9S745	GO Process	GO:0048584	Positive regulation of response to stimulus
+PAD4	3702.Q9S745	GO Process	GO:0048585	Negative regulation of response to stimulus
+PAD4	3702.Q9S745	GO Process	GO:0048646	Anatomical structure formation involved in morphogenesis
+PAD4	3702.Q9S745	GO Process	GO:0048731	System development
+PAD4	3702.Q9S745	GO Process	GO:0048827	Phyllome development
+PAD4	3702.Q9S745	GO Process	GO:0048856	Anatomical structure development
+PAD4	3702.Q9S745	GO Process	GO:0050789	Regulation of biological process
+PAD4	3702.Q9S745	GO Process	GO:0050794	Regulation of cellular process
+PAD4	3702.Q9S745	GO Process	GO:0050829	Defense response to Gram-negative bacterium
+PAD4	3702.Q9S745	GO Process	GO:0050896	Response to stimulus
+PAD4	3702.Q9S745	GO Process	GO:0051176	Positive regulation of sulfur metabolic process
+PAD4	3702.Q9S745	GO Process	GO:0051707	Response to other organism
+PAD4	3702.Q9S745	GO Process	GO:0051716	Cellular response to stimulus
+PAD4	3702.Q9S745	GO Process	GO:0052322	Positive regulation of phytoalexin biosynthetic process
+PAD4	3702.Q9S745	GO Process	GO:0060866	Leaf abscission
+PAD4	3702.Q9S745	GO Process	GO:0062012	Regulation of small molecule metabolic process
+PAD4	3702.Q9S745	GO Process	GO:0065007	Biological regulation
+PAD4	3702.Q9S745	GO Process	GO:0070297	Regulation of phosphorelay signal transduction system
+PAD4	3702.Q9S745	GO Process	GO:0070298	Negative regulation of phosphorelay signal transduction system
+PAD4	3702.Q9S745	GO Process	GO:0070482	Response to oxygen levels
+PAD4	3702.Q9S745	GO Process	GO:0070887	Cellular response to chemical stimulus
+PAD4	3702.Q9S745	GO Process	GO:0071322	Cellular response to carbohydrate stimulus
+PAD4	3702.Q9S745	GO Process	GO:0071324	Cellular response to disaccharide stimulus
+PAD4	3702.Q9S745	GO Process	GO:0071327	Cellular response to trehalose stimulus
+PAD4	3702.Q9S745	GO Process	GO:0071369	Cellular response to ethylene stimulus
+PAD4	3702.Q9S745	GO Process	GO:0071446	Cellular response to salicylic acid stimulus
+PAD4	3702.Q9S745	GO Process	GO:0071495	Cellular response to endogenous stimulus
+PAD4	3702.Q9S745	GO Process	GO:0080134	Regulation of response to stress
+PAD4	3702.Q9S745	GO Process	GO:0080142	Regulation of salicylic acid biosynthetic process
+PAD4	3702.Q9S745	GO Process	GO:0080151	Positive regulation of salicylic acid mediated signaling pathway
+PAD4	3702.Q9S745	GO Process	GO:0090693	Plant organ senescence
+PAD4	3702.Q9S745	GO Process	GO:0098542	Defense response to other organism
+PAD4	3702.Q9S745	GO Process	GO:0099402	Plant organ development
+PAD4	3702.Q9S745	GO Process	GO:0140546	Defense response to symbiont
+PAD4	3702.Q9S745	GO Process	GO:1900367	Positive regulation of defense response to insect
+PAD4	3702.Q9S745	GO Process	GO:1900376	Regulation of secondary metabolite biosynthetic process
+PAD4	3702.Q9S745	GO Process	GO:1900378	Positive regulation of secondary metabolite biosynthetic process
+PAD4	3702.Q9S745	GO Process	GO:1900424	Regulation of defense response to bacterium
+PAD4	3702.Q9S745	GO Process	GO:1900426	Positive regulation of defense response to bacterium
+PAD4	3702.Q9S745	GO Process	GO:1901183	Positive regulation of camalexin biosynthetic process
+PAD4	3702.Q9S745	GO Process	GO:1901700	Response to oxygen-containing compound
+PAD4	3702.Q9S745	GO Process	GO:1901701	Cellular response to oxygen-containing compound
+PAD4	3702.Q9S745	GO Process	GO:1902531	Regulation of intracellular signal transduction
+PAD4	3702.Q9S745	GO Process	GO:1902532	Negative regulation of intracellular signal transduction
+PAD4	3702.Q9S745	GO Process	GO:2000022	Regulation of jasmonic acid mediated signaling pathway
+PAD4	3702.Q9S745	GO Process	GO:2000031	Regulation of salicylic acid mediated signaling pathway
+PAD4	3702.Q9S745	GO Process	GO:2000068	Regulation of defense response to insect
+PAD4	3702.Q9S745	GO Process	GO:2000377	Regulation of reactive oxygen species metabolic process
+PAD4	3702.Q9S745	GO Function	GO:0003824	Catalytic activity
+PAD4	3702.Q9S745	GO Function	GO:0005488	Binding
+PAD4	3702.Q9S745	GO Function	GO:0005515	Protein binding
+PAD4	3702.Q9S745	GO Function	GO:0016298	Lipase activity
+PAD4	3702.Q9S745	GO Function	GO:0016740	Transferase activity
+PAD4	3702.Q9S745	GO Function	GO:0016787	Hydrolase activity
+PAD4	3702.Q9S745	GO Function	GO:0016788	Hydrolase activity, acting on ester bonds
+PAD4	3702.Q9S745	GO Component	GO:0005622	Intracellular anatomical structure
+PAD4	3702.Q9S745	GO Component	GO:0005634	Nucleus
+PAD4	3702.Q9S745	GO Component	GO:0005737	Cytoplasm
+PAD4	3702.Q9S745	GO Component	GO:0005829	Cytosol
+PAD4	3702.Q9S745	GO Component	GO:0032991	Protein-containing complex
+PAD4	3702.Q9S745	GO Component	GO:0043226	Organelle
+PAD4	3702.Q9S745	GO Component	GO:0043227	Membrane-bounded organelle
+PAD4	3702.Q9S745	GO Component	GO:0043229	Intracellular organelle
+PAD4	3702.Q9S745	GO Component	GO:0043231	Intracellular membrane-bounded organelle
+PAD4	3702.Q9S745	GO Component	GO:0106093	EDS1 disease-resistance complex
+PAD4	3702.Q9S745	GO Component	GO:0110165	Cellular anatomical structure
+PAD4	3702.Q9S745	STRING clusters	CL:19841	Mixed, incl. LysM domain, and Apoptotic protease-activating factors, helical domain
+PAD4	3702.Q9S745	STRING clusters	CL:19930	Mixed, incl. NAD+ nucleosidase activity, cyclic ADP-ribose generating, and EDS1, EP domain
+PAD4	3702.Q9S745	STRING clusters	CL:19932	Mixed, incl. EDS1, EP domain, and Powdery mildew resistance protein, RPW8 domain
+PAD4	3702.Q9S745	STRING clusters	CL:19934	Mixed, incl. EDS1, EP domain, and Powdery mildew resistance protein, RPW8 domain
+PAD4	3702.Q9S745	STRING clusters	CL:19937	EDS1, EP domain, and Powdery mildew resistance protein, RPW8 domain
+PAD4	3702.Q9S745	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+PAD4	3702.Q9S745	COMPARTMENTS	GOCC:0005634	Nucleus
+PAD4	3702.Q9S745	COMPARTMENTS	GOCC:0005737	Cytoplasm
+PAD4	3702.Q9S745	COMPARTMENTS	GOCC:0005829	Cytosol
+PAD4	3702.Q9S745	COMPARTMENTS	GOCC:0032991	Protein-containing complex
+PAD4	3702.Q9S745	COMPARTMENTS	GOCC:0043226	Organelle
+PAD4	3702.Q9S745	COMPARTMENTS	GOCC:0043227	Membrane-bounded organelle
+PAD4	3702.Q9S745	COMPARTMENTS	GOCC:0043229	Intracellular organelle
+PAD4	3702.Q9S745	COMPARTMENTS	GOCC:0043231	Intracellular membrane-bounded organelle
+PAD4	3702.Q9S745	COMPARTMENTS	GOCC:0106093	EDS1 disease-resistance complex
+PAD4	3702.Q9S745	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+PAD4	3702.Q9S745	UniProt Keywords	KW-0378	Hydrolase
+PAD4	3702.Q9S745	UniProt Keywords	KW-0381	Hypersensitive response
+PAD4	3702.Q9S745	UniProt Keywords	KW-0442	Lipid degradation
+PAD4	3702.Q9S745	UniProt Keywords	KW-0443	Lipid metabolism
+PAD4	3702.Q9S745	UniProt Keywords	KW-0539	Nucleus
+PAD4	3702.Q9S745	UniProt Keywords	KW-0611	Plant defense
+PAD4	3702.Q9S745	UniProt Keywords	KW-0808	Transferase
+PAD4	3702.Q9S745	UniProt Keywords	KW-0936	Ethylene signaling pathway
+PAD4	3702.Q9S745	UniProt Keywords	KW-0963	Cytoplasm
+PAD4	3702.Q9S745	UniProt Keywords	KW-1184	Jasmonic acid signaling pathway
+PAD4	3702.Q9S745	Pfam	PF01764	Lipase (class 3)
+PAD4	3702.Q9S745	InterPro	IPR002921	Fungal lipase-type domain
+PAD4	3702.Q9S745	InterPro	IPR029058	Alpha/Beta hydrolase fold
+PAD4	3702.Q9S745	InterPro	IPR041266	EDS1, EP domain
+PDF1.2A	3702.Q9FI23	GO Process	GO:0001906	Cell killing
+PDF1.2A	3702.Q9FI23	GO Process	GO:0006950	Response to stress
+PDF1.2A	3702.Q9FI23	GO Process	GO:0006952	Defense response
+PDF1.2A	3702.Q9FI23	GO Process	GO:0009605	Response to external stimulus
+PDF1.2A	3702.Q9FI23	GO Process	GO:0009607	Response to biotic stimulus
+PDF1.2A	3702.Q9FI23	GO Process	GO:0009611	Response to wounding
+PDF1.2A	3702.Q9FI23	GO Process	GO:0009620	Response to fungus
+PDF1.2A	3702.Q9FI23	GO Process	GO:0009625	Response to insect
+PDF1.2A	3702.Q9FI23	GO Process	GO:0009719	Response to endogenous stimulus
+PDF1.2A	3702.Q9FI23	GO Process	GO:0009723	Response to ethylene
+PDF1.2A	3702.Q9FI23	GO Process	GO:0009725	Response to hormone
+PDF1.2A	3702.Q9FI23	GO Process	GO:0009751	Response to salicylic acid
+PDF1.2A	3702.Q9FI23	GO Process	GO:0009753	Response to jasmonic acid
+PDF1.2A	3702.Q9FI23	GO Process	GO:0009861	Jasmonic acid and ethylene-dependent systemic resistance
+PDF1.2A	3702.Q9FI23	GO Process	GO:0009987	Cellular process
+PDF1.2A	3702.Q9FI23	GO Process	GO:0031640	Killing of cells of another organism
+PDF1.2A	3702.Q9FI23	GO Process	GO:0033993	Response to lipid
+PDF1.2A	3702.Q9FI23	GO Process	GO:0042221	Response to chemical
+PDF1.2A	3702.Q9FI23	GO Process	GO:0043207	Response to external biotic stimulus
+PDF1.2A	3702.Q9FI23	GO Process	GO:0044419	Biological process involved in interspecies interaction between organisms
+PDF1.2A	3702.Q9FI23	GO Process	GO:0050832	Defense response to fungus
+PDF1.2A	3702.Q9FI23	GO Process	GO:0050896	Response to stimulus
+PDF1.2A	3702.Q9FI23	GO Process	GO:0051707	Response to other organism
+PDF1.2A	3702.Q9FI23	GO Process	GO:0070542	Response to fatty acid
+PDF1.2A	3702.Q9FI23	GO Process	GO:0098542	Defense response to other organism
+PDF1.2A	3702.Q9FI23	GO Process	GO:0140546	Defense response to symbiont
+PDF1.2A	3702.Q9FI23	GO Process	GO:0141060	Disruption of anatomical structure in another organism
+PDF1.2A	3702.Q9FI23	GO Process	GO:0141061	Disruption of cell in another organism
+PDF1.2A	3702.Q9FI23	GO Process	GO:1901700	Response to oxygen-containing compound
+PDF1.2A	3702.Q9FI23	GO Function	GO:0005488	Binding
+PDF1.2A	3702.Q9FI23	GO Function	GO:0005515	Protein binding
+PDF1.2A	3702.Q9FI23	GO Component	GO:0005576	Extracellular region
+PDF1.2A	3702.Q9FI23	GO Component	GO:0110165	Cellular anatomical structure
+PDF1.2A	3702.Q9FI23	STRING clusters	CL:26618	Mixed, incl. Response to fatty acid, and alpha-Linolenic acid metabolism
+PDF1.2A	3702.Q9FI23	STRING clusters	CL:26619	Mixed, incl. alpha-Linolenic acid metabolism, and Jasmonic acid signaling pathway
+PDF1.2A	3702.Q9FI23	STRING clusters	CL:26733	Mixed, incl. Regulation of systemic acquired resistance, and Allergen V5/Tpx-1-related, conserved site
+PDF1.2A	3702.Q9FI23	STRING clusters	CL:26734	Mixed, incl. Zinc finger C2HC, NPR-type, and Allergen V5/Tpx-1-related, conserved site
+PDF1.2A	3702.Q9FI23	STRING clusters	CL:26766	Mixed, incl. Allergen V5/Tpx-1-related, conserved site, and Chitin binding domain
+PDF1.2A	3702.Q9FI23	STRING clusters	CL:26770	Mixed, incl. Cytokine activity, and Glucan exo-1,3-beta-glucosidase activity
+PDF1.2A	3702.Q9FI23	KEGG	ath04016	MAPK signaling pathway - plant
+PDF1.2A	3702.Q9FI23	COMPARTMENTS	GOCC:0005576	Extracellular region
+PDF1.2A	3702.Q9FI23	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+PDF1.2A	3702.Q9FI23	UniProt Keywords	KW-0295	Fungicide
+PDF1.2A	3702.Q9FI23	UniProt Keywords	KW-0611	Plant defense
+PDF1.2A	3702.Q9FI23	UniProt Keywords	KW-0732	Signal
+PDF1.2A	3702.Q9FI23	UniProt Keywords	KW-0873	Pyrrolidone carboxylic acid
+PDF1.2A	3702.Q9FI23	UniProt Keywords	KW-0929	Antimicrobial
+PDF1.2A	3702.Q9FI23	UniProt Keywords	KW-0964	Secreted
+PDF1.2A	3702.Q9FI23	UniProt Keywords	KW-1015	Disulfide bond
+PDF1.2A	3702.Q9FI23	InterPro	IPR003614	Knottin, scorpion toxin-like
+PDF1.2A	3702.Q9FI23	InterPro	IPR008176	Defensin, plant
+PDF1.2A	3702.Q9FI23	InterPro	IPR036574	Knottin, scorpion toxin-like superfamily
+PDF1.2A	3702.Q9FI23	SMART	SM00505	Knottins
+PR1	3702.Q39187	GO Component	GO:0005576	Extracellular region
+PR1	3702.Q39187	GO Component	GO:0005615	Extracellular space
+PR1	3702.Q39187	GO Component	GO:0110165	Cellular anatomical structure
+PR1	3702.Q39187	STRING clusters	CL:26618	Mixed, incl. Response to fatty acid, and alpha-Linolenic acid metabolism
+PR1	3702.Q39187	STRING clusters	CL:26619	Mixed, incl. alpha-Linolenic acid metabolism, and Jasmonic acid signaling pathway
+PR1	3702.Q39187	STRING clusters	CL:26733	Mixed, incl. Regulation of systemic acquired resistance, and Allergen V5/Tpx-1-related, conserved site
+PR1	3702.Q39187	STRING clusters	CL:26734	Mixed, incl. Zinc finger C2HC, NPR-type, and Allergen V5/Tpx-1-related, conserved site
+PR1	3702.Q39187	STRING clusters	CL:26735	Zinc finger C2HC, NPR-type, and Seed dormancy control
+PR1	3702.Q39187	STRING clusters	CL:26737	Mixed, incl. Regulatory protein NPR, and NPR1 interacting
+PR1	3702.Q39187	KEGG	ath04016	MAPK signaling pathway - plant
+PR1	3702.Q39187	KEGG	ath04075	Plant hormone signal transduction
+PR1	3702.Q39187	KEGG	ath04626	Plant-pathogen interaction
+PR1	3702.Q39187	Reactome	MAP-168249	Innate Immune System
+PR1	3702.Q39187	Reactome	MAP-168256	Immune System
+PR1	3702.Q39187	Reactome	MAP-6798695	Neutrophil degranulation
+PR1	3702.Q39187	COMPARTMENTS	GOCC:0005576	Extracellular region
+PR1	3702.Q39187	COMPARTMENTS	GOCC:0005615	Extracellular space
+PR1	3702.Q39187	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+PR1	3702.Q39187	UniProt Keywords	KW-0732	Signal
+PR1	3702.Q39187	InterPro	IPR001283	Cysteine-rich secretory protein-related
+PR1	3702.Q39187	InterPro	IPR014044	CAP domain
+PR1	3702.Q39187	InterPro	IPR018244	Allergen V5/Tpx-1-related, conserved site
+PR1	3702.Q39187	InterPro	IPR035940	CAP superfamily
+PR1	3702.Q39187	SMART	SM00198	SCP / Tpx-1 / Ag5 / PR-1 / Sc7 family of extracellular domains.
+TGA2	3702.P43273	GO Process	GO:0002376	Immune system process
+TGA2	3702.P43273	GO Process	GO:0006082	Organic acid metabolic process
+TGA2	3702.P43273	GO Process	GO:0006139	Nucleobase-containing compound metabolic process
+TGA2	3702.P43273	GO Process	GO:0006351	DNA-templated transcription
+TGA2	3702.P43273	GO Process	GO:0006355	Regulation of DNA-templated transcription
+TGA2	3702.P43273	GO Process	GO:0006950	Response to stress
+TGA2	3702.P43273	GO Process	GO:0006952	Defense response
+TGA2	3702.P43273	GO Process	GO:0006955	Immune response
+TGA2	3702.P43273	GO Process	GO:0007154	Cell communication
+TGA2	3702.P43273	GO Process	GO:0007165	Signal transduction
+TGA2	3702.P43273	GO Process	GO:0008152	Metabolic process
+TGA2	3702.P43273	GO Process	GO:0008219	Cell death
+TGA2	3702.P43273	GO Process	GO:0009058	Biosynthetic process
+TGA2	3702.P43273	GO Process	GO:0009059	Macromolecule biosynthetic process
+TGA2	3702.P43273	GO Process	GO:0009410	Response to xenobiotic stimulus
+TGA2	3702.P43273	GO Process	GO:0009605	Response to external stimulus
+TGA2	3702.P43273	GO Process	GO:0009607	Response to biotic stimulus
+TGA2	3702.P43273	GO Process	GO:0009626	Plant-type hypersensitive response
+TGA2	3702.P43273	GO Process	GO:0009627	Systemic acquired resistance
+TGA2	3702.P43273	GO Process	GO:0009696	Salicylic acid metabolic process
+TGA2	3702.P43273	GO Process	GO:0009697	Salicylic acid biosynthetic process
+TGA2	3702.P43273	GO Process	GO:0009751	Response to salicylic acid
+TGA2	3702.P43273	GO Process	GO:0009862	Systemic acquired resistance, salicylic acid mediated signaling pathway
+TGA2	3702.P43273	GO Process	GO:0009863	Salicylic acid mediated signaling pathway
+TGA2	3702.P43273	GO Process	GO:0009889	Regulation of biosynthetic process
+TGA2	3702.P43273	GO Process	GO:0009890	Negative regulation of biosynthetic process
+TGA2	3702.P43273	GO Process	GO:0009891	Positive regulation of biosynthetic process
+TGA2	3702.P43273	GO Process	GO:0009892	Negative regulation of metabolic process
+TGA2	3702.P43273	GO Process	GO:0009893	Positive regulation of metabolic process
+TGA2	3702.P43273	GO Process	GO:0009987	Cellular process
+TGA2	3702.P43273	GO Process	GO:0010467	Gene expression
+TGA2	3702.P43273	GO Process	GO:0010468	Regulation of gene expression
+TGA2	3702.P43273	GO Process	GO:0010556	Regulation of macromolecule biosynthetic process
+TGA2	3702.P43273	GO Process	GO:0010557	Positive regulation of macromolecule biosynthetic process
+TGA2	3702.P43273	GO Process	GO:0010558	Negative regulation of macromolecule biosynthetic process
+TGA2	3702.P43273	GO Process	GO:0010604	Positive regulation of macromolecule metabolic process
+TGA2	3702.P43273	GO Process	GO:0010605	Negative regulation of macromolecule metabolic process
+TGA2	3702.P43273	GO Process	GO:0012501	Programmed cell death
+TGA2	3702.P43273	GO Process	GO:0016053	Organic acid biosynthetic process
+TGA2	3702.P43273	GO Process	GO:0016070	RNA metabolic process
+TGA2	3702.P43273	GO Process	GO:0018958	Phenol-containing compound metabolic process
+TGA2	3702.P43273	GO Process	GO:0019219	Regulation of nucleobase-containing compound metabolic process
+TGA2	3702.P43273	GO Process	GO:0019222	Regulation of metabolic process
+TGA2	3702.P43273	GO Process	GO:0019752	Carboxylic acid metabolic process
+TGA2	3702.P43273	GO Process	GO:0023052	Signaling
+TGA2	3702.P43273	GO Process	GO:0032774	RNA biosynthetic process
+TGA2	3702.P43273	GO Process	GO:0032787	Monocarboxylic acid metabolic process
+TGA2	3702.P43273	GO Process	GO:0033554	Cellular response to stress
+TGA2	3702.P43273	GO Process	GO:0034050	Symbiont-induced defense-related programmed cell death
+TGA2	3702.P43273	GO Process	GO:0034654	Nucleobase-containing compound biosynthetic process
+TGA2	3702.P43273	GO Process	GO:0042221	Response to chemical
+TGA2	3702.P43273	GO Process	GO:0042537	Benzene-containing compound metabolic process
+TGA2	3702.P43273	GO Process	GO:0043170	Macromolecule metabolic process
+TGA2	3702.P43273	GO Process	GO:0043207	Response to external biotic stimulus
+TGA2	3702.P43273	GO Process	GO:0043436	Oxoacid metabolic process
+TGA2	3702.P43273	GO Process	GO:0044238	Primary metabolic process
+TGA2	3702.P43273	GO Process	GO:0044281	Small molecule metabolic process
+TGA2	3702.P43273	GO Process	GO:0044283	Small molecule biosynthetic process
+TGA2	3702.P43273	GO Process	GO:0044419	Biological process involved in interspecies interaction between organisms
+TGA2	3702.P43273	GO Process	GO:0045087	Innate immune response
+TGA2	3702.P43273	GO Process	GO:0045892	Negative regulation of DNA-templated transcription
+TGA2	3702.P43273	GO Process	GO:0045893	Positive regulation of DNA-templated transcription
+TGA2	3702.P43273	GO Process	GO:0045934	Negative regulation of nucleobase-containing compound metabolic process
+TGA2	3702.P43273	GO Process	GO:0045935	Positive regulation of nucleobase-containing compound metabolic process
+TGA2	3702.P43273	GO Process	GO:0046189	Phenol-containing compound biosynthetic process
+TGA2	3702.P43273	GO Process	GO:0046394	Carboxylic acid biosynthetic process
+TGA2	3702.P43273	GO Process	GO:0048518	Positive regulation of biological process
+TGA2	3702.P43273	GO Process	GO:0048519	Negative regulation of biological process
+TGA2	3702.P43273	GO Process	GO:0048522	Positive regulation of cellular process
+TGA2	3702.P43273	GO Process	GO:0048523	Negative regulation of cellular process
+TGA2	3702.P43273	GO Process	GO:0050789	Regulation of biological process
+TGA2	3702.P43273	GO Process	GO:0050794	Regulation of cellular process
+TGA2	3702.P43273	GO Process	GO:0050896	Response to stimulus
+TGA2	3702.P43273	GO Process	GO:0051252	Regulation of RNA metabolic process
+TGA2	3702.P43273	GO Process	GO:0051253	Negative regulation of RNA metabolic process
+TGA2	3702.P43273	GO Process	GO:0051254	Positive regulation of RNA metabolic process
+TGA2	3702.P43273	GO Process	GO:0051707	Response to other organism
+TGA2	3702.P43273	GO Process	GO:0051716	Cellular response to stimulus
+TGA2	3702.P43273	GO Process	GO:0060255	Regulation of macromolecule metabolic process
+TGA2	3702.P43273	GO Process	GO:0065007	Biological regulation
+TGA2	3702.P43273	GO Process	GO:0070887	Cellular response to chemical stimulus
+TGA2	3702.P43273	GO Process	GO:0071446	Cellular response to salicylic acid stimulus
+TGA2	3702.P43273	GO Process	GO:0072330	Monocarboxylic acid biosynthetic process
+TGA2	3702.P43273	GO Process	GO:0080090	Regulation of primary metabolic process
+TGA2	3702.P43273	GO Process	GO:0090304	Nucleic acid metabolic process
+TGA2	3702.P43273	GO Process	GO:0098542	Defense response to other organism
+TGA2	3702.P43273	GO Process	GO:0140546	Defense response to symbiont
+TGA2	3702.P43273	GO Process	GO:0141187	Nucleic acid biosynthetic process
+TGA2	3702.P43273	GO Process	GO:1901700	Response to oxygen-containing compound
+TGA2	3702.P43273	GO Process	GO:1901701	Cellular response to oxygen-containing compound
+TGA2	3702.P43273	GO Process	GO:1902679	Negative regulation of RNA biosynthetic process
+TGA2	3702.P43273	GO Process	GO:1902680	Positive regulation of RNA biosynthetic process
+TGA2	3702.P43273	GO Process	GO:2001141	Regulation of RNA biosynthetic process
+TGA2	3702.P43273	GO Function	GO:0000976	Transcription cis-regulatory region binding
+TGA2	3702.P43273	GO Function	GO:0001067	Transcription regulatory region nucleic acid binding
+TGA2	3702.P43273	GO Function	GO:0003676	Nucleic acid binding
+TGA2	3702.P43273	GO Function	GO:0003677	DNA binding
+TGA2	3702.P43273	GO Function	GO:0003690	Double-stranded DNA binding
+TGA2	3702.P43273	GO Function	GO:0003700	DNA-binding transcription factor activity
+TGA2	3702.P43273	GO Function	GO:0005488	Binding
+TGA2	3702.P43273	GO Function	GO:0005515	Protein binding
+TGA2	3702.P43273	GO Function	GO:0043565	Sequence-specific DNA binding
+TGA2	3702.P43273	GO Function	GO:0140110	Transcription regulator activity
+TGA2	3702.P43273	GO Function	GO:1990837	Sequence-specific double-stranded DNA binding
+TGA2	3702.P43273	GO Component	GO:0005622	Intracellular anatomical structure
+TGA2	3702.P43273	GO Component	GO:0005634	Nucleus
+TGA2	3702.P43273	GO Component	GO:0005667	Transcription regulator complex
+TGA2	3702.P43273	GO Component	GO:0005737	Cytoplasm
+TGA2	3702.P43273	GO Component	GO:0017053	Transcription repressor complex
+TGA2	3702.P43273	GO Component	GO:0032991	Protein-containing complex
+TGA2	3702.P43273	GO Component	GO:0043226	Organelle
+TGA2	3702.P43273	GO Component	GO:0043227	Membrane-bounded organelle
+TGA2	3702.P43273	GO Component	GO:0043229	Intracellular organelle
+TGA2	3702.P43273	GO Component	GO:0043231	Intracellular membrane-bounded organelle
+TGA2	3702.P43273	GO Component	GO:0090571	RNA polymerase II transcription repressor complex
+TGA2	3702.P43273	GO Component	GO:0090575	RNA polymerase II transcription regulator complex
+TGA2	3702.P43273	GO Component	GO:0110165	Cellular anatomical structure
+TGA2	3702.P43273	GO Component	GO:0140513	Nuclear protein-containing complex
+TGA2	3702.P43273	STRING clusters	CL:26618	Mixed, incl. Response to fatty acid, and alpha-Linolenic acid metabolism
+TGA2	3702.P43273	STRING clusters	CL:26619	Mixed, incl. alpha-Linolenic acid metabolism, and Jasmonic acid signaling pathway
+TGA2	3702.P43273	STRING clusters	CL:26733	Mixed, incl. Regulation of systemic acquired resistance, and Allergen V5/Tpx-1-related, conserved site
+TGA2	3702.P43273	STRING clusters	CL:26734	Mixed, incl. Zinc finger C2HC, NPR-type, and Allergen V5/Tpx-1-related, conserved site
+TGA2	3702.P43273	STRING clusters	CL:26735	Zinc finger C2HC, NPR-type, and Seed dormancy control
+TGA2	3702.P43273	STRING clusters	CL:26737	Mixed, incl. Regulatory protein NPR, and NPR1 interacting
+TGA2	3702.P43273	STRING clusters	CL:26740	Regulatory protein NPR, and Response to xenobiotic stimulus
+TGA2	3702.P43273	KEGG	ath04075	Plant hormone signal transduction
+TGA2	3702.P43273	Reactome	MAP-8953854	Metabolism of RNA
+TGA2	3702.P43273	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+TGA2	3702.P43273	COMPARTMENTS	GOCC:0005634	Nucleus
+TGA2	3702.P43273	COMPARTMENTS	GOCC:0005737	Cytoplasm
+TGA2	3702.P43273	COMPARTMENTS	GOCC:0043226	Organelle
+TGA2	3702.P43273	COMPARTMENTS	GOCC:0043227	Membrane-bounded organelle
+TGA2	3702.P43273	COMPARTMENTS	GOCC:0043229	Intracellular organelle
+TGA2	3702.P43273	COMPARTMENTS	GOCC:0043231	Intracellular membrane-bounded organelle
+TGA2	3702.P43273	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+TGA2	3702.P43273	UniProt Keywords	KW-0010	Activator
+TGA2	3702.P43273	UniProt Keywords	KW-0175	Coiled coil
+TGA2	3702.P43273	UniProt Keywords	KW-0238	DNA-binding
+TGA2	3702.P43273	UniProt Keywords	KW-0381	Hypersensitive response
+TGA2	3702.P43273	UniProt Keywords	KW-0539	Nucleus
+TGA2	3702.P43273	UniProt Keywords	KW-0611	Plant defense
+TGA2	3702.P43273	UniProt Keywords	KW-0804	Transcription
+TGA2	3702.P43273	UniProt Keywords	KW-0805	Transcription regulation
+TGA2	3702.P43273	Pfam	PF14144	Seed dormancy control
+TGA2	3702.P43273	InterPro	IPR004827	Basic-leucine zipper domain
+TGA2	3702.P43273	InterPro	IPR025422	Transcription factor TGA like domain
+TGA2	3702.P43273	InterPro	IPR046347	Basic-leucine zipper domain superfamily
+TGA2	3702.P43273	SMART	SM00338	Basic region leucin zipper
+WRKY70	3702.Q9LY00	GO Process	GO:0000160	Phosphorelay signal transduction system
+WRKY70	3702.Q9LY00	GO Process	GO:0000302	Response to reactive oxygen species
+WRKY70	3702.Q9LY00	GO Process	GO:0001666	Response to hypoxia
+WRKY70	3702.Q9LY00	GO Process	GO:0002218	Activation of innate immune response
+WRKY70	3702.Q9LY00	GO Process	GO:0002229	Defense response to oomycetes
+WRKY70	3702.Q9LY00	GO Process	GO:0002239	Response to oomycetes
+WRKY70	3702.Q9LY00	GO Process	GO:0002252	Immune effector process
+WRKY70	3702.Q9LY00	GO Process	GO:0002253	Activation of immune response
+WRKY70	3702.Q9LY00	GO Process	GO:0002376	Immune system process
+WRKY70	3702.Q9LY00	GO Process	GO:0002682	Regulation of immune system process
+WRKY70	3702.Q9LY00	GO Process	GO:0002684	Positive regulation of immune system process
+WRKY70	3702.Q9LY00	GO Process	GO:0002831	Regulation of response to biotic stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0002833	Positive regulation of response to biotic stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0003006	Developmental process involved in reproduction
+WRKY70	3702.Q9LY00	GO Process	GO:0006082	Organic acid metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0006355	Regulation of DNA-templated transcription
+WRKY70	3702.Q9LY00	GO Process	GO:0006790	Sulfur compound metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0006950	Response to stress
+WRKY70	3702.Q9LY00	GO Process	GO:0006952	Defense response
+WRKY70	3702.Q9LY00	GO Process	GO:0006955	Immune response
+WRKY70	3702.Q9LY00	GO Process	GO:0006970	Response to osmotic stress
+WRKY70	3702.Q9LY00	GO Process	GO:0006979	Response to oxidative stress
+WRKY70	3702.Q9LY00	GO Process	GO:0007154	Cell communication
+WRKY70	3702.Q9LY00	GO Process	GO:0007165	Signal transduction
+WRKY70	3702.Q9LY00	GO Process	GO:0007166	Cell surface receptor signaling pathway
+WRKY70	3702.Q9LY00	GO Process	GO:0007275	Multicellular organism development
+WRKY70	3702.Q9LY00	GO Process	GO:0008152	Metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0009058	Biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:0009403	Toxin biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:0009404	Toxin metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0009605	Response to external stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0009607	Response to biotic stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0009617	Response to bacterium
+WRKY70	3702.Q9LY00	GO Process	GO:0009620	Response to fungus
+WRKY70	3702.Q9LY00	GO Process	GO:0009625	Response to insect
+WRKY70	3702.Q9LY00	GO Process	GO:0009627	Systemic acquired resistance
+WRKY70	3702.Q9LY00	GO Process	GO:0009628	Response to abiotic stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0009682	Induced systemic resistance
+WRKY70	3702.Q9LY00	GO Process	GO:0009700	Indole phytoalexin biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:0009719	Response to endogenous stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0009723	Response to ethylene
+WRKY70	3702.Q9LY00	GO Process	GO:0009725	Response to hormone
+WRKY70	3702.Q9LY00	GO Process	GO:0009741	Response to brassinosteroid
+WRKY70	3702.Q9LY00	GO Process	GO:0009742	Brassinosteroid mediated signaling pathway
+WRKY70	3702.Q9LY00	GO Process	GO:0009751	Response to salicylic acid
+WRKY70	3702.Q9LY00	GO Process	GO:0009753	Response to jasmonic acid
+WRKY70	3702.Q9LY00	GO Process	GO:0009755	Hormone-mediated signaling pathway
+WRKY70	3702.Q9LY00	GO Process	GO:0009759	Indole glucosinolate biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:0009791	Post-embryonic development
+WRKY70	3702.Q9LY00	GO Process	GO:0009862	Systemic acquired resistance, salicylic acid mediated signaling pathway
+WRKY70	3702.Q9LY00	GO Process	GO:0009863	Salicylic acid mediated signaling pathway
+WRKY70	3702.Q9LY00	GO Process	GO:0009864	Induced systemic resistance, jasmonic acid mediated signaling pathway
+WRKY70	3702.Q9LY00	GO Process	GO:0009867	Jasmonic acid mediated signaling pathway
+WRKY70	3702.Q9LY00	GO Process	GO:0009873	Ethylene-activated signaling pathway
+WRKY70	3702.Q9LY00	GO Process	GO:0009889	Regulation of biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:0009890	Negative regulation of biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:0009892	Negative regulation of metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0009908	Flower development
+WRKY70	3702.Q9LY00	GO Process	GO:0009966	Regulation of signal transduction
+WRKY70	3702.Q9LY00	GO Process	GO:0009967	Positive regulation of signal transduction
+WRKY70	3702.Q9LY00	GO Process	GO:0009987	Cellular process
+WRKY70	3702.Q9LY00	GO Process	GO:0010104	Regulation of ethylene-activated signaling pathway
+WRKY70	3702.Q9LY00	GO Process	GO:0010119	Regulation of stomatal movement
+WRKY70	3702.Q9LY00	GO Process	GO:0010120	Camalexin biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:0010150	Leaf senescence
+WRKY70	3702.Q9LY00	GO Process	GO:0010468	Regulation of gene expression
+WRKY70	3702.Q9LY00	GO Process	GO:0010556	Regulation of macromolecule biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:0010558	Negative regulation of macromolecule biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:0010605	Negative regulation of macromolecule metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0010646	Regulation of cell communication
+WRKY70	3702.Q9LY00	GO Process	GO:0010647	Positive regulation of cell communication
+WRKY70	3702.Q9LY00	GO Process	GO:0016144	S-glycoside biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:0019219	Regulation of nucleobase-containing compound metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0019222	Regulation of metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0019748	Secondary metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0019760	Glucosinolate metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0019761	Glucosinolate biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:0022414	Reproductive process
+WRKY70	3702.Q9LY00	GO Process	GO:0023051	Regulation of signaling
+WRKY70	3702.Q9LY00	GO Process	GO:0023052	Signaling
+WRKY70	3702.Q9LY00	GO Process	GO:0023056	Positive regulation of signaling
+WRKY70	3702.Q9LY00	GO Process	GO:0031347	Regulation of defense response
+WRKY70	3702.Q9LY00	GO Process	GO:0031349	Positive regulation of defense response
+WRKY70	3702.Q9LY00	GO Process	GO:0032101	Regulation of response to external stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0032103	Positive regulation of response to external stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0032501	Multicellular organismal process
+WRKY70	3702.Q9LY00	GO Process	GO:0032502	Developmental process
+WRKY70	3702.Q9LY00	GO Process	GO:0032870	Cellular response to hormone stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0033554	Cellular response to stress
+WRKY70	3702.Q9LY00	GO Process	GO:0033993	Response to lipid
+WRKY70	3702.Q9LY00	GO Process	GO:0035556	Intracellular signal transduction
+WRKY70	3702.Q9LY00	GO Process	GO:0036293	Response to decreased oxygen levels
+WRKY70	3702.Q9LY00	GO Process	GO:0036294	Cellular response to decreased oxygen levels
+WRKY70	3702.Q9LY00	GO Process	GO:0042221	Response to chemical
+WRKY70	3702.Q9LY00	GO Process	GO:0042343	Indole glucosinolate metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0042430	Indole-containing compound metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0042435	Indole-containing compound biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:0042742	Defense response to bacterium
+WRKY70	3702.Q9LY00	GO Process	GO:0043207	Response to external biotic stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0043401	Steroid hormone receptor signaling pathway
+WRKY70	3702.Q9LY00	GO Process	GO:0043436	Oxoacid metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0044272	Sulfur compound biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:0044281	Small molecule metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0044419	Biological process involved in interspecies interaction between organisms
+WRKY70	3702.Q9LY00	GO Process	GO:0044550	Secondary metabolite biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:0045087	Innate immune response
+WRKY70	3702.Q9LY00	GO Process	GO:0045088	Regulation of innate immune response
+WRKY70	3702.Q9LY00	GO Process	GO:0045089	Positive regulation of innate immune response
+WRKY70	3702.Q9LY00	GO Process	GO:0045892	Negative regulation of DNA-templated transcription
+WRKY70	3702.Q9LY00	GO Process	GO:0045934	Negative regulation of nucleobase-containing compound metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0046217	Indole phytoalexin metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0047484	Regulation of response to osmotic stress
+WRKY70	3702.Q9LY00	GO Process	GO:0048366	Leaf development
+WRKY70	3702.Q9LY00	GO Process	GO:0048367	Shoot system development
+WRKY70	3702.Q9LY00	GO Process	GO:0048437	Floral organ development
+WRKY70	3702.Q9LY00	GO Process	GO:0048518	Positive regulation of biological process
+WRKY70	3702.Q9LY00	GO Process	GO:0048519	Negative regulation of biological process
+WRKY70	3702.Q9LY00	GO Process	GO:0048522	Positive regulation of cellular process
+WRKY70	3702.Q9LY00	GO Process	GO:0048523	Negative regulation of cellular process
+WRKY70	3702.Q9LY00	GO Process	GO:0048545	Response to steroid hormone
+WRKY70	3702.Q9LY00	GO Process	GO:0048583	Regulation of response to stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0048584	Positive regulation of response to stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0048608	Reproductive structure development
+WRKY70	3702.Q9LY00	GO Process	GO:0048731	System development
+WRKY70	3702.Q9LY00	GO Process	GO:0048827	Phyllome development
+WRKY70	3702.Q9LY00	GO Process	GO:0048856	Anatomical structure development
+WRKY70	3702.Q9LY00	GO Process	GO:0050776	Regulation of immune response
+WRKY70	3702.Q9LY00	GO Process	GO:0050778	Positive regulation of immune response
+WRKY70	3702.Q9LY00	GO Process	GO:0050789	Regulation of biological process
+WRKY70	3702.Q9LY00	GO Process	GO:0050793	Regulation of developmental process
+WRKY70	3702.Q9LY00	GO Process	GO:0050794	Regulation of cellular process
+WRKY70	3702.Q9LY00	GO Process	GO:0050832	Defense response to fungus
+WRKY70	3702.Q9LY00	GO Process	GO:0050896	Response to stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0051093	Negative regulation of developmental process
+WRKY70	3702.Q9LY00	GO Process	GO:0051252	Regulation of RNA metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0051253	Negative regulation of RNA metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0051707	Response to other organism
+WRKY70	3702.Q9LY00	GO Process	GO:0051716	Cellular response to stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0052314	Phytoalexin metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0052315	Phytoalexin biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:0052317	Camalexin metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0060255	Regulation of macromolecule metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0061458	Reproductive system development
+WRKY70	3702.Q9LY00	GO Process	GO:0065007	Biological regulation
+WRKY70	3702.Q9LY00	GO Process	GO:0070297	Regulation of phosphorelay signal transduction system
+WRKY70	3702.Q9LY00	GO Process	GO:0070482	Response to oxygen levels
+WRKY70	3702.Q9LY00	GO Process	GO:0070542	Response to fatty acid
+WRKY70	3702.Q9LY00	GO Process	GO:0070887	Cellular response to chemical stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0071367	Cellular response to brassinosteroid stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0071369	Cellular response to ethylene stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0071383	Cellular response to steroid hormone stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0071395	Cellular response to jasmonic acid stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0071396	Cellular response to lipid
+WRKY70	3702.Q9LY00	GO Process	GO:0071398	Cellular response to fatty acid
+WRKY70	3702.Q9LY00	GO Process	GO:0071446	Cellular response to salicylic acid stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0071453	Cellular response to oxygen levels
+WRKY70	3702.Q9LY00	GO Process	GO:0071456	Cellular response to hypoxia
+WRKY70	3702.Q9LY00	GO Process	GO:0071495	Cellular response to endogenous stimulus
+WRKY70	3702.Q9LY00	GO Process	GO:0080090	Regulation of primary metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:0080134	Regulation of response to stress
+WRKY70	3702.Q9LY00	GO Process	GO:0080151	Positive regulation of salicylic acid mediated signaling pathway
+WRKY70	3702.Q9LY00	GO Process	GO:0080187	Floral organ senescence
+WRKY70	3702.Q9LY00	GO Process	GO:0090333	Regulation of stomatal closure
+WRKY70	3702.Q9LY00	GO Process	GO:0090567	Reproductive shoot system development
+WRKY70	3702.Q9LY00	GO Process	GO:0090693	Plant organ senescence
+WRKY70	3702.Q9LY00	GO Process	GO:0098542	Defense response to other organism
+WRKY70	3702.Q9LY00	GO Process	GO:0099402	Plant organ development
+WRKY70	3702.Q9LY00	GO Process	GO:0140546	Defense response to symbiont
+WRKY70	3702.Q9LY00	GO Process	GO:1900055	Regulation of leaf senescence
+WRKY70	3702.Q9LY00	GO Process	GO:1900056	Negative regulation of leaf senescence
+WRKY70	3702.Q9LY00	GO Process	GO:1900457	Regulation of brassinosteroid mediated signaling pathway
+WRKY70	3702.Q9LY00	GO Process	GO:1901135	Carbohydrate derivative metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:1901137	Carbohydrate derivative biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:1901657	Glycosyl compound metabolic process
+WRKY70	3702.Q9LY00	GO Process	GO:1901659	Glycosyl compound biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:1901700	Response to oxygen-containing compound
+WRKY70	3702.Q9LY00	GO Process	GO:1901701	Cellular response to oxygen-containing compound
+WRKY70	3702.Q9LY00	GO Process	GO:1902531	Regulation of intracellular signal transduction
+WRKY70	3702.Q9LY00	GO Process	GO:1902679	Negative regulation of RNA biosynthetic process
+WRKY70	3702.Q9LY00	GO Process	GO:2000022	Regulation of jasmonic acid mediated signaling pathway
+WRKY70	3702.Q9LY00	GO Process	GO:2000031	Regulation of salicylic acid mediated signaling pathway
+WRKY70	3702.Q9LY00	GO Process	GO:2000070	Regulation of response to water deprivation
+WRKY70	3702.Q9LY00	GO Process	GO:2001141	Regulation of RNA biosynthetic process
+WRKY70	3702.Q9LY00	GO Function	GO:0000976	Transcription cis-regulatory region binding
+WRKY70	3702.Q9LY00	GO Function	GO:0001067	Transcription regulatory region nucleic acid binding
+WRKY70	3702.Q9LY00	GO Function	GO:0003676	Nucleic acid binding
+WRKY70	3702.Q9LY00	GO Function	GO:0003677	DNA binding
+WRKY70	3702.Q9LY00	GO Function	GO:0003690	Double-stranded DNA binding
+WRKY70	3702.Q9LY00	GO Function	GO:0003700	DNA-binding transcription factor activity
+WRKY70	3702.Q9LY00	GO Function	GO:0005488	Binding
+WRKY70	3702.Q9LY00	GO Function	GO:0005515	Protein binding
+WRKY70	3702.Q9LY00	GO Function	GO:0043565	Sequence-specific DNA binding
+WRKY70	3702.Q9LY00	GO Function	GO:0140110	Transcription regulator activity
+WRKY70	3702.Q9LY00	GO Function	GO:1990837	Sequence-specific double-stranded DNA binding
+WRKY70	3702.Q9LY00	GO Component	GO:0005622	Intracellular anatomical structure
+WRKY70	3702.Q9LY00	GO Component	GO:0005634	Nucleus
+WRKY70	3702.Q9LY00	GO Component	GO:0043226	Organelle
+WRKY70	3702.Q9LY00	GO Component	GO:0043227	Membrane-bounded organelle
+WRKY70	3702.Q9LY00	GO Component	GO:0043229	Intracellular organelle
+WRKY70	3702.Q9LY00	GO Component	GO:0043231	Intracellular membrane-bounded organelle
+WRKY70	3702.Q9LY00	GO Component	GO:0110165	Cellular anatomical structure
+WRKY70	3702.Q9LY00	STRING clusters	CL:19296	Mixed, incl. WRKY transcription factor, plant, and Cellular response to hypoxia
+WRKY70	3702.Q9LY00	STRING clusters	CL:19566	WRKY transcription factor, plant, and BSD domain
+WRKY70	3702.Q9LY00	STRING clusters	CL:19568	WRKY transcription factor, plant, and BSD domain
+WRKY70	3702.Q9LY00	STRING clusters	CL:19570	WRKY transcription factor, plant, and 3xHMG-box protein HMGB6/HMGB13
+WRKY70	3702.Q9LY00	STRING clusters	CL:19571	WRKY transcription factor, plant
+WRKY70	3702.Q9LY00	STRING clusters	CL:19572	WRKY transcription factor, plant
+WRKY70	3702.Q9LY00	STRING clusters	CL:19574	Regulation of brassinosteroid mediated signaling pathway, and Response to chitin
+WRKY70	3702.Q9LY00	COMPARTMENTS	GOCC:0005622	Intracellular anatomical structure
+WRKY70	3702.Q9LY00	COMPARTMENTS	GOCC:0005634	Nucleus
+WRKY70	3702.Q9LY00	COMPARTMENTS	GOCC:0043226	Organelle
+WRKY70	3702.Q9LY00	COMPARTMENTS	GOCC:0043227	Membrane-bounded organelle
+WRKY70	3702.Q9LY00	COMPARTMENTS	GOCC:0043229	Intracellular organelle
+WRKY70	3702.Q9LY00	COMPARTMENTS	GOCC:0043231	Intracellular membrane-bounded organelle
+WRKY70	3702.Q9LY00	COMPARTMENTS	GOCC:0110165	Cellular anatomical structure
+WRKY70	3702.Q9LY00	UniProt Keywords	KW-0238	DNA-binding
+WRKY70	3702.Q9LY00	UniProt Keywords	KW-0539	Nucleus
+WRKY70	3702.Q9LY00	UniProt Keywords	KW-0611	Plant defense
+WRKY70	3702.Q9LY00	UniProt Keywords	KW-0804	Transcription
+WRKY70	3702.Q9LY00	UniProt Keywords	KW-0805	Transcription regulation
+WRKY70	3702.Q9LY00	UniProt Keywords	KW-0936	Ethylene signaling pathway
+WRKY70	3702.Q9LY00	UniProt Keywords	KW-1070	Brassinosteroid signaling pathway
+WRKY70	3702.Q9LY00	UniProt Keywords	KW-1184	Jasmonic acid signaling pathway
+WRKY70	3702.Q9LY00	InterPro	IPR003657	WRKY domain
+WRKY70	3702.Q9LY00	InterPro	IPR036576	WRKY domain superfamily
+WRKY70	3702.Q9LY00	InterPro	IPR044810	WRKY transcription factor, plant
+WRKY70	3702.Q9LY00	SMART	SM00774	DNA binding domain
